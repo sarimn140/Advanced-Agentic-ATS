@@ -1,0 +1,386 @@
+[
+  {
+    "key": "seed_001_backend_py_rich",
+    "archetype": "backend_py",
+    "variant": "rich",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_002_backend_py_alias",
+    "archetype": "backend_py",
+    "variant": "alias",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_003_backend_py_paraphrase",
+    "archetype": "backend_py",
+    "variant": "paraphrase",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_004_backend_py_junior",
+    "archetype": "backend_py",
+    "variant": "junior",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_005_backend_py_mixed",
+    "archetype": "backend_py",
+    "variant": "mixed",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_006_data_sci_rich",
+    "archetype": "data_sci",
+    "variant": "rich",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_007_data_sci_alias",
+    "archetype": "data_sci",
+    "variant": "alias",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_008_data_sci_paraphrase",
+    "archetype": "data_sci",
+    "variant": "paraphrase",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_009_data_sci_junior",
+    "archetype": "data_sci",
+    "variant": "junior",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_010_data_sci_mixed",
+    "archetype": "data_sci",
+    "variant": "mixed",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_011_frontend_rich",
+    "archetype": "frontend",
+    "variant": "rich",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_012_frontend_alias",
+    "archetype": "frontend",
+    "variant": "alias",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_013_frontend_paraphrase",
+    "archetype": "frontend",
+    "variant": "paraphrase",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_014_frontend_junior",
+    "archetype": "frontend",
+    "variant": "junior",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_015_frontend_mixed",
+    "archetype": "frontend",
+    "variant": "mixed",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_016_devops_rich",
+    "archetype": "devops",
+    "variant": "rich",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_017_devops_alias",
+    "archetype": "devops",
+    "variant": "alias",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_018_devops_paraphrase",
+    "archetype": "devops",
+    "variant": "paraphrase",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_019_devops_junior",
+    "archetype": "devops",
+    "variant": "junior",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_020_devops_mixed",
+    "archetype": "devops",
+    "variant": "mixed",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_021_java_rich",
+    "archetype": "java",
+    "variant": "rich",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_022_java_alias",
+    "archetype": "java",
+    "variant": "alias",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_023_java_paraphrase",
+    "archetype": "java",
+    "variant": "paraphrase",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_024_java_junior",
+    "archetype": "java",
+    "variant": "junior",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_025_java_mixed",
+    "archetype": "java",
+    "variant": "mixed",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_026_mobile_rich",
+    "archetype": "mobile",
+    "variant": "rich",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_027_mobile_alias",
+    "archetype": "mobile",
+    "variant": "alias",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_028_mobile_paraphrase",
+    "archetype": "mobile",
+    "variant": "paraphrase",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_029_mobile_junior",
+    "archetype": "mobile",
+    "variant": "junior",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_030_mobile_mixed",
+    "archetype": "mobile",
+    "variant": "mixed",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_031_qa_rich",
+    "archetype": "qa",
+    "variant": "rich",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_032_qa_alias",
+    "archetype": "qa",
+    "variant": "alias",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_033_qa_paraphrase",
+    "archetype": "qa",
+    "variant": "paraphrase",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_034_qa_junior",
+    "archetype": "qa",
+    "variant": "junior",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_035_qa_mixed",
+    "archetype": "qa",
+    "variant": "mixed",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_036_data_eng_rich",
+    "archetype": "data_eng",
+    "variant": "rich",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_037_data_eng_alias",
+    "archetype": "data_eng",
+    "variant": "alias",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_038_data_eng_paraphrase",
+    "archetype": "data_eng",
+    "variant": "paraphrase",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_039_data_eng_junior",
+    "archetype": "data_eng",
+    "variant": "junior",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_040_data_eng_mixed",
+    "archetype": "data_eng",
+    "variant": "mixed",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_041_security_rich",
+    "archetype": "security",
+    "variant": "rich",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_042_security_alias",
+    "archetype": "security",
+    "variant": "alias",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_043_security_paraphrase",
+    "archetype": "security",
+    "variant": "paraphrase",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_044_security_junior",
+    "archetype": "security",
+    "variant": "junior",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_045_security_mixed",
+    "archetype": "security",
+    "variant": "mixed",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_046_product_rich",
+    "archetype": "product",
+    "variant": "rich",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_047_product_alias",
+    "archetype": "product",
+    "variant": "alias",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_048_product_paraphrase",
+    "archetype": "product",
+    "variant": "paraphrase",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_049_product_junior",
+    "archetype": "product",
+    "variant": "junior",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_050_product_mixed",
+    "archetype": "product",
+    "variant": "mixed",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_051_design_rich",
+    "archetype": "design",
+    "variant": "rich",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_052_design_alias",
+    "archetype": "design",
+    "variant": "alias",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_053_design_paraphrase",
+    "archetype": "design",
+    "variant": "paraphrase",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_054_design_junior",
+    "archetype": "design",
+    "variant": "junior",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_055_design_mixed",
+    "archetype": "design",
+    "variant": "mixed",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_056_recruiter_rich",
+    "archetype": "recruiter",
+    "variant": "rich",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_057_recruiter_alias",
+    "archetype": "recruiter",
+    "variant": "alias",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_058_recruiter_paraphrase",
+    "archetype": "recruiter",
+    "variant": "paraphrase",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_059_recruiter_junior",
+    "archetype": "recruiter",
+    "variant": "junior",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_060_recruiter_mixed",
+    "archetype": "recruiter",
+    "variant": "mixed",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_061_stuffer",
+    "archetype": "stuffer",
+    "variant": "stuffer",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_062_stuffer",
+    "archetype": "stuffer",
+    "variant": "stuffer",
+    "group": "slice_B"
+  },
+  {
+    "key": "seed_063_stuffer",
+    "archetype": "stuffer",
+    "variant": "stuffer",
+    "group": "slice_A"
+  },
+  {
+    "key": "seed_064_stuffer",
+    "archetype": "stuffer",
+    "variant": "stuffer",
+    "group": "slice_B"
+  }
+]

@@ -1,0 +1,2 @@
+-r requirements-colab.txt
+sentence-transformers>=3.0,<6.0
